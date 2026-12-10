@@ -78,6 +78,12 @@ cargo build --release --features "sqlite,mcp"
 
 ## Quick Start
 
+Create a file named `hello.tl` with these contents:
+
+```tl
+print("Hello, World!")
+```
+
 ```bash
 # Run a script
 tl run hello.tl
